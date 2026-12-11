@@ -1,0 +1,30 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # There is no build step: the plugin is plain ESM with no dependencies.
+      - name: Syntax check
+        run: |
+          node --check index.js
+          node --check search.js
+          node --check registry.js
+          node --check tool.js
+
+      - name: Test — pure ranking helpers
+        run: node --test tests/search.test.mjs
+
+      - name: Test — tool wiring
+        run: node --test tests/plugin.test.mjs

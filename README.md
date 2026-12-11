@@ -1,5 +1,7 @@
 # dsh-workspace-search
 
+[![check](https://github.com/Niobium-41-nb/dsh-workspace-search/actions/workflows/check.yml/badge.svg)](https://github.com/Niobium-41-nb/dsh-workspace-search/actions/workflows/check.yml) [![license](https://img.shields.io/github/license/Niobium-41-nb/dsh-workspace-search)](https://github.com/Niobium-41-nb/dsh-workspace-search/blob/main/LICENSE)
+
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that adds **one read-only Agent
 tool**, `workspace_search`, for finding a workspace (a registered project folder) by title or directory path.
 
