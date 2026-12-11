@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace search",
+    "description": "Adds one read-only Agent tool, workspace_search, that finds a Harness workspace (project folder) by title or directory path. Each match reports the workspace id, canonical path, live and archived session counts, and a few recent session titles, so an approximate name like \"the ACM folder\" resolves to an exact path without opening every session. Omit the query to list all workspaces. It reads ctx.workspaceRegistry and, when mounted, folds session titles through ctx.sessionQuery; it never creates, renames, deletes, or archives a workspace, and it needs no network, no port, and no process. In a profile without the workspace registry (a headless or base composition) the tool stays registered and explains that it is unavailable.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "dsh-workspace-search",
+  "version": "0.1.0",
+  "description": "Search DeepSeek Harness workspaces by title or directory path from a single read-only Agent tool, with bounded session-title context so a project directory can be identified without opening every session",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "search.js",
+    "registry.js",
+    "tool.js",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+  },
+  "scripts": {
+    "test": "node --test tests/search.test.mjs tests/plugin.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "workspace",
+    "search",
+    "project"
+  ]
+}

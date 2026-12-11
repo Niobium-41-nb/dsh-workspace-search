@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作区搜索",
+    "description": "增加一个只读的 Agent 工具 workspace_search：按标题或目录路径查找 Harness 的工作区（项目文件夹）。每条结果给出工作区 id、规范路径、未归档/已归档会话数，以及最近几个会话标题，因此像「那个 ACM 文件夹」这样的模糊说法可以直接定位到确切路径，不必逐个点开会话。省略 query 时按排序列出全部工作区。工具读取 ctx.workspaceRegistry，并在挂载时经 ctx.sessionQuery 折叠会话标题；它不会创建、改名、删除或归档工作区，不需要网络、端口或后台进程。在没有工作区注册表的 profile（headless 或 base 组合）里，工具仍然注册，并明确说明它不可用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+lib/
+*.tsbuildinfo
+.test-state/
+.DS_Store
+Thumbs.db
+*.log
+pnpm-lock.yaml

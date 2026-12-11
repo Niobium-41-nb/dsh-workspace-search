@@ -1,0 +1,9 @@
+# dsh-workspace-search bundle layer: mount the read-only workspace search tool.
+#
+# The Host half registers one Agent tool (`workspace_search`) that reads the
+# workspace registry already mounted by the Web app layer. It never creates,
+# renames, or archives a workspace, starts no process, and opens no port, so it
+# is safe to mount in any profile that has `ctx.workspaceRegistry`.
+- insert:
+    - id: workspace-search
+      name: 'dsh-workspace-search'
